@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>css</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <style>
+p{
+    background-color: lightpink;
+}
+    </style>
+
+</head>
+<body>
+    <div class="classselector">
+<p style="background-color: blue;">
+    My nam is prabin yadav
+</p>
+<p>
+    My nam is prabin yadav
+</p>
+<p>
+    My nam is prabin yadav
+</p>
+<p>
+    My nam is prabin yadav
+</p>
+<p>
+    My nam is prabin yadav
+</p>
+</div>
+<div class="classselector">
+    <ul>
+        <li>abi</li>
+        <li>ram</li>
+        <li>shsh</li>
+        <li>ss</li>
+    </ul>
+</div>
+<div id = "div1">
+    <h1>ID selector1 </h1>
+</div>
+<div id= "div2">
+    <h2>ID selector2</h2>
+</div>
+</body>
+    <body>
+    <h1>CSS Combinator Selectors Example</h1>
+
+       <div class="box descendant">
+        <h2>1. Descendant Combinator (space)</h2>
+        <p>Direct paragraph inside div (Styled)</p>
+        <div>
+            <p>Nested paragraph inside another div (Also styled)</p>
+        </div>
+    </div>
+
+    <hr>
+
+  
+    <div class="box child">
+        <h2>2. Child Combinator (>)</h2>
+        <p>Direct child paragraph (Styled)</p>
+        <div>
+            <p>Nested paragraph (NOT styled because it's a grandchild)</p>
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="box adjacent">
+        <h2>3. Adjacent Sibling (+)</h2>
+        <p>I am the first sibling (Targeted)</p>
+        <p>I am the second sibling (NOT targeted)</p>
+    </div>
+
+    <hr>
+
+        <div class="box general">
+        <h2>4. General Sibling (~)</h2>
+        <p>First sibling (Styled)</p>
+        <span>A random span tag</span>
+        <p>Second sibling (Also styled)</p>
+    </div>
+
+</body>
+
+<style>
+
+.descendant p { 
+    color: #3498db; 
+}
+
+
+.child > p { 
+    color: #27ae60; 
+}
+
+
+.adjacent h2 + p { 
+    color: #e74c3c; 
+}
+
+
+.general h2 ~ p { 
+    color: #8e44ad; 
+}
+
+</style>
+</html>
